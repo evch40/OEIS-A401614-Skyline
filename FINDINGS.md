@@ -103,7 +103,7 @@ The following are separate checked results. See the [build and dependency notes]
 
 ## 7. Sources and attribution
 
-This is an AI-assisted research archive maintained for [evch40](https://github.com/evch40). OpenAI models assisted with proof development, review, formalization, and exposition. “Reviewed” means a separate mathematical check within this project, not external peer review. No first-solver credit is claimed.
+ChatGPT (GPT-6.3 Astra) was used in the development of this research. “Reviewed” means a separate mathematical check within this project, not external peer review. No first-solver credit is claimed.
 
 The skyline problem is credited to **Sudharsan Rajendiran** in the [upstream statement](lean/OMAStatements/S_oeis_a401614.lean). The definitions follow [A401614](https://oeis.org/A401614) and the [formal problem](https://lefttosolve.com/p/oeis-a401614). The starting points include the strict-hull and finite-budget decomposition in [brennanmceachran's public problem notes](https://lefttosolve.com/p/oeis-a401614/agent.txt), the endpoint-removal and relaxation tests documented there by bodzio321 and masmt555, and the [earlier formal reductions](https://github.com/lefttosolve2/open-math-agents/pull/127563). The preceding sources should be consulted before attributing novelty to individual methods. This report concerns the mathematical findings of this attempt; it is not an upstream solution submission.
 
